@@ -1,11 +1,21 @@
 Planning for DigitalMace final project BELOW
 
+CONCEPTS: exploration, survival, betrayal
+
+1. Camera Perspective - Top-down, slightly tilted
+2. How many players? - Ideally 4 (more than 2)
+2b. Input Method - Ideally Controller (Keyboard potentially)
+3. Main Mechanics/Interactions - Class-specific entryways - dependent on the player; Power-ups, Items, etc.; Keys to open door; Fog of War
+4. Player Experience Goals - 
+
 CORE CONCEPTS
 - Locked in a house
 - exploration
 - survival
+- YOU ARE BETRAYED
 - LEVERS to get out of the house
 
+MECHANICAL ELEMENTS
 - four player multiplayer
 - controller-based
 - player-based actions - dependent on player color
@@ -28,11 +38,3 @@ TRAITOR
 - Traitor revives over time (potentially?)
 - Traitor tries to defeat the other three players before they escape
 - Traitor is publicly known when discovered
-
-CONCEPTS: exploration, survival, betrayal
-
-1. Camera Perspective - Top-down, slightly tilted
-2. How many players? - Ideally 4 (more than 2)
-2b. Input Method - Ideally Controller (Keyboard potentially)
-3. Main Mechanics/Interactions - Class-specific entryways - dependent on the player; Power-ups, Items, etc.; Keys to open door; Fog of War
-4. Player Experience Goals - 
