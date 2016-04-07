@@ -1,20 +1,26 @@
-Planning for DigitalMace final project BELOW:
+Planning for DigitalMace final project BELOW
 
+CORE CONCEPTS
 - Locked in a house
-- four player multiplayer
-- controller-based
 - exploration
 - survival
+- LEVERS to get out of the house
+
+- four player multiplayer
+- controller-based
+- player-based actions - dependent on player color
+- calling mechanic based on buttons on controller I.E. "I need the Red Guy over here" --> Press Red Button
+- can find keys to open doors without the color-coded character
+
+CAMERA ANGLE
 - Top-down (slight angle) perspective
 - Camera pans out as players move away from each other
+
+ROOMS
 - Procedurally generated rooms
-- player-based actions - dependent on player color
 - upgrades and items around the house (randomly spawning)
 - fog of war effect - unoccupied rooms have the light off
 - new rooms need to be discovered
-- calling mechanic based on buttons on controller - "I need the Red Guy over here" --> Press Red Button
-- Trying to find keys to open doors without the color-coded character
-- LEVERS to get out of the house
 
 TRAITOR
 - chance of a Traitor!
