@@ -38,3 +38,11 @@ TRAITOR
 - Traitor revives over time (potentially?)
 - Traitor tries to defeat the other three players before they escape
 - Traitor is publicly known when discovered
+
+
+ROBERT'S ADVICE
+4 Systems to Prototype:
+- Camera - keep all players in view
+- Controllers - xinput.net - unity port
+- Prototype a level - What would an interesting level be
+- Player - door interactions
